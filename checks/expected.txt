@@ -1,0 +1,2 @@
+n=2027 m=2028 tau=18 i=1
+primes=6057 candidates=35183982 positions=105551940 fine=6187 matches=1 max_m=864849629091906057600 max_tau=368640
