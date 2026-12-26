@@ -1,0 +1,3 @@
+import NativeFullTheorem
+#check original_equation_unique
+#print axioms original_equation_unique
