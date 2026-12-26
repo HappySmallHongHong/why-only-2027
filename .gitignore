@@ -1,0 +1,25 @@
+# Local builds and dependencies
+.lake/
+*.olean
+*.ilean
+*.c.o
+*.o
+*.dylib
+*.so
+*.dll
+*.exe
+*.a
+/check
+/build/
+/rebuild.*
+*.log
+*.zip
+
+# Local editor, OS and environment
+.DS_Store
+._*
+.vscode/
+.idea/
+.env
+.env.*
+__pycache__/
