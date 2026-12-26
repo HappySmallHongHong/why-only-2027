@@ -1,0 +1,24 @@
+Lean 4.19.0 · Apple Silicon · Proof2027 v0.4
+
+$ lake env lean lean/CheckImported.lean
+original_equation_unique (n : ℕ) : OriginalFinal2027.OriginalSol n ↔ n = 2027
+'original_equation_unique' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+$ lake env lean lean/Audit.lean
+OriginalCount.quadruples_iff (m a b c d : ℕ) (hm : m ≠ 0) :
+  (a, b, c, d) ∈ OriginalCount.quadruples m ↔ 0 < a ∧ a ≤ b ∧ b ≤ c ∧ c ≤ d ∧ a * d = m ∧ b * c = m
+def OriginalCount.quadruples : ℕ → Finset (ℕ × ℕ × ℕ × ℕ) :=
+fun m =>
+  {x ∈ Finset.range (m + 1) ×ˢ Finset.range (m + 1) ×ˢ Finset.range (m + 1) ×ˢ Finset.range (m + 1) |
+    x.1 ≤ x.2.1 ∧ x.2.1 ≤ x.2.2.1 ∧ x.2.2.1 ≤ x.2.2.2 ∧ x.1 * x.2.2.2 = m ∧ x.2.1 * x.2.2.1 = m}
+def OriginalFinal2027.OriginalSol : ℕ → Prop :=
+fun n =>
+  0 < n ∧ OriginalCount.originalF n ^ 2 + OriginalCount.originalF (n + 1) ^ 2 + OriginalCount.originalF (n + 2) ^ 2 = n
+'OriginalCount.originalF_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalFinal2027.original_uniqueness_of_result' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'FastBridge.result_eq' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'fast_result_true' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'audit_quadruples' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
